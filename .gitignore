@@ -1,0 +1,38 @@
+# AWS credentials and sensitive files - NEVER commit
+.aws/
+*.pem
+*.key
+*credentials*
+*secret*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Deployment reports with sensitive info
+deployment_report.md
+admin_access_instructions.md
+
+# Node
+node_modules/
+build/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Kiro IDE
+.kiro-server/
